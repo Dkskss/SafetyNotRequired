@@ -44,6 +44,17 @@ SelectionIndicator.BorderSizePixel = 0
 SelectionIndicator.Visible = false
 SelectionIndicator.Parent = Sidebar
 
+local DeviceLabel = Instance.new("TextLabel")
+DeviceLabel.Size = UDim2.new(1, -20, 0, 20)
+DeviceLabel.Position = UDim2.new(0, 10, 1, -25)
+DeviceLabel.BackgroundTransparency = 1
+DeviceLabel.Font = Enum.Font.RobotoMono
+DeviceLabel.Text = "YOU ON: " .. (IsMobile and "MOBILE" or "PC")
+DeviceLabel.TextColor3 = Color3.fromRGB(100, 100, 100)
+DeviceLabel.TextSize = 10
+DeviceLabel.TextXAlignment = Enum.TextXAlignment.Left
+DeviceLabel.Parent = Sidebar
+
 local MainContainer = Instance.new("Frame")
 MainContainer.Name = "MainContent"
 MainContainer.Size = UDim2.new(1, -(SidebarWidth + 40), 1, -80)
@@ -343,4 +354,4 @@ local function CreateNotification(message)
 	end)
 end
 
-CreateNotification("Loading Mobile UI...")
+CreateNotification("Loading UI...")
